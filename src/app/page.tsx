@@ -46,6 +46,7 @@ const CLASS_STYLES = [
   { ...LIGHT, card: "from-accent to-orange-700 text-white shadow-[0_24px_50px_-24px_rgb(212_0_7/0.7)]" },
   { ...LIGHT, card: "from-emerald-700 to-emerald-600 text-white shadow-[0_24px_50px_-24px_rgb(4_120_87/0.8)]" },
   { ...LIGHT, card: "from-violet-700 to-purple-600 text-white shadow-[0_24px_50px_-24px_rgb(109_40_217/0.8)]" },
+  { ...LIGHT, card: "from-teal-700 to-cyan-600 text-white shadow-[0_24px_50px_-24px_rgb(15_118_110/0.8)]" },
   { tile: "bg-navy text-sun", sub: "text-navy/70", place: "text-navy/75", chipA: "bg-navy text-white", chipB: "bg-white/60 text-navy", card: "from-sun to-amber-300 text-navy shadow-[0_24px_50px_-24px_rgb(255_196_46/0.7)]" },
 ] as const;
 
@@ -379,12 +380,12 @@ export default async function Home(props: PageProps<"/">) {
                 <p className="mt-3 max-w-2xl text-lg text-white/75">{t("ඔබට ආසන්නම පන්තිය තෝරාගන්න, නැතිනම් Online එකෙන් සම්බන්ධ වෙන්න.")}</p>
               </div>
             </div>
-            <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-6 lg:gap-5">
+            <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
               {CLASS_LOCATIONS.map((c, i) => {
                 const [brand, area] = c.name.split(" - ");
                 const sc = CLASS_STYLES[i % CLASS_STYLES.length];
                 return (
-                  <li key={c.name} className={`${i >= 3 ? "lg:col-span-3" : "lg:col-span-2"} ${i === CLASS_LOCATIONS.length - 1 && i % 2 === 0 ? "sm:col-span-2" : ""}`}>
+                  <li key={c.name}>
                     <article className={`h-full rounded-3xl bg-gradient-to-br p-6 transition duration-300 hover:-translate-y-1 ${sc.card}`}>
                       <div className="flex items-start gap-4">
                         <span className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl shadow-lg ${sc.tile}`}>
