@@ -36,7 +36,7 @@ export default async function AuthLayout({ children }: LayoutProps<"/">) {
         </div>
 
         <div className="relative flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-3 pr-5">
-          <Image src="/teacher.jpg" alt="" width={56} height={56} className="h-14 w-14 rounded-xl object-cover" />
+          <Image src="/teacher-2026.jpg" alt="" width={56} height={56} className="h-14 w-14 rounded-xl object-cover" />
           <div className="leading-tight">
             <p className="font-semibold">{TEACHER.name}</p>
             <p className="mt-1 flex items-center gap-1.5 text-sm text-sun">

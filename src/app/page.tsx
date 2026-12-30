@@ -167,7 +167,7 @@ export default async function Home(props: PageProps<"/">) {
             <PixelBlocks className="absolute -right-8 -top-8 z-0 rotate-180" />
             <div className="absolute inset-0 translate-x-4 translate-y-4 rounded-t-[999px] rounded-b-[2rem] border-2 border-sun/50" aria-hidden="true" />
             <div className="relative z-10 aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[2rem] bg-sun shadow-[0_40px_80px_-30px_rgb(255_196_46/0.55)]">
-              <Image src="/teacher.jpg" alt={t("Innovative ICT ගුරුවරයා")} fill sizes="(min-width: 1024px) 28rem, 24rem" className="object-cover" priority />
+              <Image src="/teacher-2026.jpg" alt={t("Innovative ICT ගුරුවරයා")} fill sizes="(min-width: 1024px) 28rem, 24rem" className="object-cover" priority />
             </div>
             <div className="float-a absolute left-2 bottom-10 z-20 max-w-[92%] rounded-2xl bg-white p-3.5 text-navy sm:p-4 shadow-[0_24px_40px_-18px_rgb(0_0_0/0.6)] sm:-left-10">
               <p className="text-sm font-semibold text-accent">{TEACHER.title}</p>
@@ -348,7 +348,7 @@ export default async function Home(props: PageProps<"/">) {
           <div className="mesh-hero pixel-grid relative grid gap-8 overflow-hidden rounded-[2.5rem] p-8 text-white lg:grid-cols-[auto_1fr] lg:items-center lg:gap-14 lg:p-14">
             <div className="relative mx-auto lg:mx-0">
               <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-t-[999px] rounded-b-3xl border-2 border-sun/50" aria-hidden="true" />
-              <Image src="/teacher.jpg" alt="" width={256} height={320} className="relative h-56 w-44 rounded-t-[999px] rounded-b-3xl bg-sun object-cover lg:h-72 lg:w-56" />
+              <Image src="/teacher-2026.jpg" alt="" width={256} height={320} className="relative h-56 w-44 rounded-t-[999px] rounded-b-3xl bg-sun object-cover lg:h-72 lg:w-56" />
             </div>
             <div>
               <h2 className="text-3xl font-bold sm:text-5xl">{t("ඔබේ ICT ගුරුවරයා")}</h2>
