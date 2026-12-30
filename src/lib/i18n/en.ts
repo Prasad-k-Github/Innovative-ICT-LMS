@@ -560,6 +560,7 @@ export const EN: Record<string, string> = {
   "නෑලුව": "Neluwa",
   "O/L සහ A/L": "O/L and A/L",
   "මානාවිල": "Manawila",
+  "නාගොඩ": "Nagoda",
   "අන්තර්ජාලය": "Online",
   "සිංහල සහ English": "Sinhala and English",
   "ICT ගුරුවරයා": "ICT Teacher",

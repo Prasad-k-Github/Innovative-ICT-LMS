@@ -118,6 +118,7 @@ export const CLASS_LOCATIONS = [
   { name: "Neth - Mapalagama", place: "මාපලගම", grades: "6 - A/L", medium: "සිංහල මාධ්‍ය" },
   { name: "Widumina - Neluwa", place: "නෑලුව", grades: "O/L සහ A/L", medium: "සිංහල මාධ්‍ය" },
   { name: "Sarasavi - Manawila", place: "මානාවිල", grades: "6 - O/L", medium: "English Medium" },
+  { name: "Lexus Collage - Nagoda", place: "නාගොඩ", grades: "6 - A/L", medium: "සිංහල මාධ්‍ය" },
   { name: "Online", place: "අන්තර්ජාලය", grades: "6 - A/L", medium: "සිංහල සහ English" },
 ] as const;
 
